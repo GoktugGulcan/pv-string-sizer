@@ -1,0 +1,11 @@
+# Generic 100 kW commercial string inverter (typical datasheet values, not a real product)
+name = "Generic 100 kW string inverter"
+ac_power_w = 100000
+max_dc_voltage_v = 1100
+mppt_min_v = 200
+mppt_max_v = 1000
+start_voltage_v = 200
+mppt_count = 10
+max_input_current_a = 30          # per MPPT
+max_short_circuit_current_a = 40  # per MPPT
+max_strings_per_mppt = 2
